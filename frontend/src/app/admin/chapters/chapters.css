@@ -1,0 +1,181 @@
+.chapters-page{
+    padding:35px;
+    background:#f8fafc;
+    min-height:100vh;
+}
+
+.chapters-header{
+    margin-bottom:30px;
+}
+
+.chapters-header h1{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:34px;
+    color:#111827;
+}
+
+.chapters-header p{
+    margin-top:10px;
+    color:#6b7280;
+}
+
+.chapters-grid{
+    display:grid;
+    grid-template-columns:360px 1fr;
+    gap:30px;
+    align-items:start;
+}
+
+.chapter-form-card,
+.chapter-list-card{
+    background:#ffffff;
+    padding:25px;
+    border-radius:16px;
+    border:1px solid #e5e7eb;
+    box-shadow:0 5px 18px rgba(0,0,0,.06);
+}
+
+.chapter-form-card h2,
+.chapter-list-card h2{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:20px;
+    color:#111827;
+}
+
+.chapter-input{
+    width:100%;
+    padding:12px 15px;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+    font-size:15px;
+    outline:none;
+    margin-bottom:20px;
+}
+
+.chapter-input:focus{
+    border-color:#2563eb;
+}
+
+.primary-btn{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+}
+
+.primary-btn:hover{
+    background:#1d4ed8;
+}
+
+.cancel-btn{
+    width:100%;
+    margin-top:12px;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#ef4444;
+    color:white;
+    cursor:pointer;
+}
+
+.cancel-btn:hover{
+    background:#dc2626;
+}
+
+.empty-text{
+    color:#6b7280;
+}
+
+.chapter-card{
+    background:#f9fafb;
+    border:1px solid #e5e7eb;
+    border-radius:12px;
+    padding:18px;
+    margin-top:18px;
+}
+
+.chapter-card h3{
+    margin:0;
+    color:#111827;
+}
+
+.chapter-card p{
+    margin-top:8px;
+    color:#6b7280;
+}
+
+.chapter-actions{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:18px;
+}
+
+.chapter-actions button{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    border:none;
+    padding:10px 16px;
+    border-radius:8px;
+    cursor:pointer;
+    color:white;
+    font-size:14px;
+}
+
+.edit-btn{
+    background:#22c55e;
+}
+
+.edit-btn:hover{
+    background:#16a34a;
+}
+
+.delete-btn{
+    background:#ef4444;
+}
+
+.delete-btn:hover{
+    background:#dc2626;
+}
+
+.ai-btn{
+    background:#8b5cf6;
+}
+
+.ai-btn:hover{
+    background:#7c3aed;
+}
+
+.upload-btn{
+    background:#2563eb;
+}
+
+.upload-btn:hover{
+    background:#1d4ed8;
+}
+
+.chapter-actions input[type="file"]{
+    width:100%;
+    padding:8px;
+    border:1px solid #d1d5db;
+    border-radius:8px;
+    background:white;
+}
+
+@media(max-width:900px){
+
+.chapters-grid{
+    grid-template-columns:1fr;
+}
+
+}

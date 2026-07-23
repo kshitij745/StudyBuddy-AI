@@ -1,0 +1,139 @@
+.student-courses{
+    min-height:100vh;
+    background:#f4f7fb;
+    padding:35px;
+}
+
+.courses-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:35px;
+}
+
+.courses-header h1{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:34px;
+    color:#111827;
+}
+
+.courses-header p{
+    margin-top:8px;
+    color:#6b7280;
+    font-size:16px;
+}
+
+.courses-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.course-card{
+    background:#ffffff;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 8px 25px rgba(0,0,0,.06);
+    transition:.3s;
+    border:1px solid #e5e7eb;
+}
+
+.course-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 12px 30px rgba(37,99,235,.15);
+}
+
+.course-icon{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    background:#dbeafe;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#2563eb;
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.course-card h2{
+    color:#111827;
+    margin-bottom:12px;
+    font-size:24px;
+}
+
+.course-card p{
+    color:#6b7280;
+    line-height:1.6;
+    margin-bottom:25px;
+}
+
+.course-actions{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.enroll-btn,
+.enrolled-btn,
+.open-btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    border:none;
+    border-radius:10px;
+    padding:12px 18px;
+    font-size:15px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.enroll-btn{
+    background:#22c55e;
+    color:white;
+}
+
+.enroll-btn:hover{
+    background:#16a34a;
+}
+
+.enrolled-btn{
+    background:#16a34a;
+    color:white;
+    cursor:default;
+}
+
+.open-btn{
+    background:#2563eb;
+    color:white;
+}
+
+.open-btn:hover{
+    background:#1d4ed8;
+}
+
+.open-btn:disabled{
+    background:#9ca3af;
+    cursor:not-allowed;
+}
+
+.empty-state{
+    grid-column:1/-1;
+    background:white;
+    border-radius:18px;
+    padding:60px;
+    text-align:center;
+    box-shadow:0 8px 25px rgba(0,0,0,.06);
+}
+
+.empty-state h3{
+    color:#111827;
+    margin-bottom:10px;
+}
+
+.empty-state p{
+    color:#6b7280;
+}

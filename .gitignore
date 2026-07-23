@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+frontend/node_modules/
+.next/
+
+# Environment
+.env
+
+# Generated files
+uploads/
+chroma_db/
+
+# OS
+.DS_Store
+Thumbs.db

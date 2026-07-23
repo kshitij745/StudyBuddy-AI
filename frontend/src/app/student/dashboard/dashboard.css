@@ -1,0 +1,152 @@
+.student-dashboard{
+    min-height:100vh;
+    background:#f4f7fb;
+    padding:35px;
+}
+
+.dashboard-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:35px;
+}
+
+.dashboard-header h1{
+    font-size:34px;
+    color:#1f2937;
+    margin-bottom:8px;
+}
+
+.dashboard-header p{
+    color:#6b7280;
+    font-size:16px;
+}
+
+.primary-btn{
+    background:#2563eb;
+    color:#fff;
+    border:none;
+    padding:14px 24px;
+    border-radius:12px;
+    font-size:15px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.primary-btn:hover{
+    background:#1d4ed8;
+}
+
+.dashboard-cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+    margin-bottom:35px;
+}
+
+.dashboard-card{
+    background:#fff;
+    border-radius:18px;
+    padding:25px;
+    display:flex;
+    align-items:center;
+    gap:18px;
+    box-shadow:0 8px 25px rgba(0,0,0,.06);
+}
+
+.card-icon{
+    width:65px;
+    height:65px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:28px;
+}
+
+.blue .card-icon{
+    background:#dbeafe;
+}
+
+.green .card-icon{
+    background:#dcfce7;
+}
+
+.orange .card-icon{
+    background:#fde68a;
+}
+
+.dashboard-card h4{
+    color:#6b7280;
+    font-size:15px;
+    margin-bottom:6px;
+}
+
+.dashboard-card h2{
+    font-size:34px;
+    color:#111827;
+}
+
+.progress-section{
+    background:#fff;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 8px 25px rgba(0,0,0,.06);
+    margin-bottom:35px;
+}
+
+.progress-header{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:15px;
+    font-weight:600;
+    color:#374151;
+}
+
+.progress-bar{
+    width:100%;
+    height:14px;
+    background:#e5e7eb;
+    border-radius:30px;
+    overflow:hidden;
+}
+
+.progress-fill{
+    height:100%;
+    background:#2563eb;
+    border-radius:30px;
+    transition:.5s;
+}
+
+.quick-actions{
+    background:#fff;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 8px 25px rgba(0,0,0,.06);
+}
+
+.quick-actions h2{
+    margin-bottom:20px;
+    color:#111827;
+}
+
+.action-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:18px;
+}
+
+.action-grid button{
+    border:none;
+    background:#2563eb;
+    color:#fff;
+    padding:16px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:15px;
+    transition:.3s;
+}
+
+.action-grid button:hover{
+    background:#1d4ed8;
+}
