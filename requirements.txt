@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+pydantic
+chromadb
+sentence-transformers
+pymupdf
+requests
+ollama
